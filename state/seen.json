@@ -340,6 +340,14 @@
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
     },
+    "HAPPYNEWYEAR": {
+      "first_seen": 1798447872,
+      "game": "原神",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
     "HB6KUVZP8TDH": {
       "first_seen": 1791182896,
       "game": "未定事件簿",
@@ -949,7 +957,7 @@
       "url": "https://hoyo-codes.seria.moe"
     }
   },
-  "last_heartbeat": 1798365597,
+  "last_heartbeat": 1798447515,
   "sign_reminders": {
     "3jbyw7p8": "2026-10-30",
     "3xvbtdni": "2026-11-29",
